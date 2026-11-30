@@ -1,30 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="custom">
 <channel id="NBCNewYorkNews"><display-name>NBC New York News</display-name></channel>
-<programme start="20261128000000 +0000" stop="20261128010000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128010000 +0000" stop="20261128020000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128020000 +0000" stop="20261128030000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128030000 +0000" stop="20261128040000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128040000 +0000" stop="20261128050000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128050000 +0000" stop="20261128060000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128060000 +0000" stop="20261128070000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128070000 +0000" stop="20261128080000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128080000 +0000" stop="20261128090000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128090000 +0000" stop="20261128100000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128100000 +0000" stop="20261128110000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128110000 +0000" stop="20261128120000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128120000 +0000" stop="20261128130000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128130000 +0000" stop="20261128140000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128140000 +0000" stop="20261128150000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128150000 +0000" stop="20261128160000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128160000 +0000" stop="20261128170000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128170000 +0000" stop="20261128180000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128180000 +0000" stop="20261128190000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128190000 +0000" stop="20261128200000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128200000 +0000" stop="20261128210000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128210000 +0000" stop="20261128220000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128220000 +0000" stop="20261128230000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
-<programme start="20261128230000 +0000" stop="20261129000000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
 <programme start="20261129000000 +0000" stop="20261129010000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
 <programme start="20261129010000 +0000" stop="20261129020000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
 <programme start="20261129020000 +0000" stop="20261129030000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
@@ -8785,4 +8761,28 @@
 <programme start="20271128210000 +0000" stop="20271128220000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
 <programme start="20271128220000 +0000" stop="20271128230000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
 <programme start="20271128230000 +0000" stop="20271129000000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129000000 +0000" stop="20271129010000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129010000 +0000" stop="20271129020000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129020000 +0000" stop="20271129030000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129030000 +0000" stop="20271129040000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129040000 +0000" stop="20271129050000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129050000 +0000" stop="20271129060000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129060000 +0000" stop="20271129070000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129070000 +0000" stop="20271129080000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129080000 +0000" stop="20271129090000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129090000 +0000" stop="20271129100000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129100000 +0000" stop="20271129110000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129110000 +0000" stop="20271129120000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129120000 +0000" stop="20271129130000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129130000 +0000" stop="20271129140000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129140000 +0000" stop="20271129150000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129150000 +0000" stop="20271129160000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129160000 +0000" stop="20271129170000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129170000 +0000" stop="20271129180000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129180000 +0000" stop="20271129190000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129190000 +0000" stop="20271129200000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129200000 +0000" stop="20271129210000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129210000 +0000" stop="20271129220000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129220000 +0000" stop="20271129230000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
+<programme start="20271129230000 +0000" stop="20271130000000 +0000" channel="NBCNewYorkNews"><title lang="en">NBC New York News</title><desc lang="en">NBC New York News</desc></programme>
 </tv>
